@@ -2,19 +2,19 @@
 
 # Personal Portfolio Website
 
-A modern and responsive personal portfolio website created using HTML, CSS, and JavaScript. This project showcases my skills, projects, education, and contact information with an attractive black theme and stars background design.
+A modern and responsive Personal Portfolio Website developed using HTML, CSS, and JavaScript. This project showcases my skills, projects, education, and contact information with an attractive black theme and stars background design.
 
 ## Features
 
-* Responsive portfolio website
-* Attractive black theme with stars pattern
-* Home section with introduction
-* About Me section
-* Skills section
-* Projects showcase
-* Contact information
+* Responsive design
 * Smooth scrolling navigation
-* Modern UI design
+* Modern black theme
+* Stars background effect
+* About Me section
+* Skills showcase
+* Projects section
+* Contact information
+* Interactive user interface
 
 ## Technologies Used
 
@@ -24,9 +24,9 @@ A modern and responsive personal portfolio website created using HTML, CSS, and 
 
 ## Projects Included
 
-* Spam Classifier Project
+* Spam Classifier
 * Responsive Landing Page
-* Tic Tac Toe Web Application
+* Tic Tac Toe Game
 
 ## Folder Structure
 
@@ -49,4 +49,4 @@ PRODIGY_WD_04
 ## Author
 
 Ishika Mansotra
-Email: ishikamansotra@gmail.com
+Email: [ishikamansotra@gmail.com](mailto:ishikamansotra@gmail.com)
